@@ -1,0 +1,16 @@
+{
+  "trial_id": 6,
+  "prune_ratio": 0.2,
+  "precision": "Uniform INT8",
+  "alpha_kd": 0.5,
+  "dual_lr": 2.0,
+  "use_dro": true,
+  "params": 14737793,
+  "est_size_mb": 14.26,
+  "val_acc": 0.7693,
+  "val_wga": 0.7274,
+  "val_eodd": 0.154,
+  "flip_rate": 0.0262,
+  "search_score": 0.9885,
+  "pareto_optimal": true
+}

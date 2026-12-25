@@ -1,0 +1,6 @@
+deployment_profile,selected_model,topsis_score,accuracy,fairness_eodd,latency_ms,memory_mb,energy_mj,pareto_5d
+Balanced Edge (All 5 Equal),B7a (Uncertainty-Protected INT8),0.8576,0.8113,0.1429,9.8,11.06,191.1,True
+Strict Fairness + Accuracy,B7a (FairHybrid FP32 ONNX),0.9495,0.8126,0.141,8.87,36.61,195.1,True
+Ultra-Low Latency Real-Time,B7a (FairHybrid FP32 ONNX),0.801,0.8126,0.141,8.87,36.61,195.1,True
+Tiny Edge Memory (<12 MB),B7a (Uncertainty-Protected INT8),0.9145,0.8113,0.1429,9.8,11.06,191.1,True
+Green AI / Lowest Energy,B7a (Uncertainty-Protected INT8),0.8643,0.8113,0.1429,9.8,11.06,191.1,True

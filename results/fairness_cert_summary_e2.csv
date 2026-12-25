@@ -1,0 +1,4 @@
+model,acc,acc_ci_lo,acc_ci_hi,acc_se,wga,wga_ci_lo,wga_ci_hi,wga_se,eodd,eodd_ci_lo,eodd_ci_hi,eodd_se,eopp1,eopp1_ci_lo,eopp1_ci_hi,cert_status
+B0 (Teacher FP32),0.8162,0.8108,0.822,0.0028,0.7974,0.7811,0.8049,0.0061,0.1452,0.1216,0.1783,0.015,0.1452,0.1165,0.1783,FAIL
+B1 (Conventional Pruned),0.8118,0.8064,0.8171,0.0028,0.7853,0.7716,0.7977,0.0066,0.1658,0.1422,0.2047,0.0161,0.1658,0.1359,0.2047,FAIL
+B7a (FairHybrid Pruned),0.8126,0.8071,0.8184,0.0028,0.7904,0.7761,0.7996,0.0059,0.141,0.1077,0.1751,0.0171,0.141,0.1077,0.1751,FAIL

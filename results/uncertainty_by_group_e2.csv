@@ -1,0 +1,22 @@
+variant,group,n,mean_entropy,high_unc_rate,flip_rate,acc
+B7a FP32 (Reference),East Asian,2769,0.3074,0.3041,0.0,0.7941
+B7a FP32 (Reference),Indian,2766,0.2673,0.2589,0.0,0.8261
+B7a FP32 (Reference),Black,2758,0.2754,0.2708,0.0,0.8144
+B7a FP32 (Reference),White,3722,0.3221,0.3318,0.0,0.7904
+B7a FP32 (Reference),Middle Eastern,2085,0.2913,0.2839,0.0,0.8307
+B7a FP32 (Reference),Latino_Hispanic,2998,0.2805,0.2755,0.0,0.8306
+B7a FP32 (Reference),Southeast Asian,2442,0.2907,0.2805,0.0,0.8124
+B7a Naive Uniform INT8,East Asian,2769,0.31,0.3091,0.0231,0.7941
+B7a Naive Uniform INT8,Indian,2766,0.2706,0.2654,0.0159,0.8261
+B7a Naive Uniform INT8,Black,2758,0.2783,0.2756,0.0196,0.8115
+B7a Naive Uniform INT8,White,3722,0.3237,0.3342,0.0188,0.7899
+B7a Naive Uniform INT8,Middle Eastern,2085,0.293,0.2825,0.0221,0.8317
+B7a Naive Uniform INT8,Latino_Hispanic,2998,0.2823,0.2728,0.0173,0.8292
+B7a Naive Uniform INT8,Southeast Asian,2442,0.2937,0.2801,0.0192,0.8161
+B7a Uncertainty-Protected INT8 (Top 20% FP32),East Asian,2769,0.308,0.3055,0.0058,0.792
+B7a Uncertainty-Protected INT8 (Top 20% FP32),Indian,2766,0.2674,0.2596,0.0036,0.8239
+B7a Uncertainty-Protected INT8 (Top 20% FP32),Black,2758,0.2758,0.2727,0.0073,0.8136
+B7a Uncertainty-Protected INT8 (Top 20% FP32),White,3722,0.3223,0.3334,0.0051,0.788
+B7a Uncertainty-Protected INT8 (Top 20% FP32),Middle Eastern,2085,0.2914,0.282,0.0077,0.8317
+B7a Uncertainty-Protected INT8 (Top 20% FP32),Latino_Hispanic,2998,0.2808,0.2732,0.0033,0.8299
+B7a Uncertainty-Protected INT8 (Top 20% FP32),Southeast Asian,2442,0.291,0.2805,0.0033,0.8116

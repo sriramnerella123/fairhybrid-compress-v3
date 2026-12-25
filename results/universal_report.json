@@ -1,0 +1,64 @@
+{
+  "model_tag": "vgg16",
+  "load_source": "Built-in Preset (VGG-16)",
+  "stage_1_architecture": {
+    "detected_architecture": "VGG-16 / VGG",
+    "architecture_family": "CNN (Plain Deep)",
+    "modality": "image",
+    "class_name": "VGG",
+    "has_conv": true,
+    "has_attention": false,
+    "has_embedding": false
+  },
+  "stage_2_original_analysis": {
+    "total_params": 138357544,
+    "trainable_params": 138357544,
+    "fp32_param_mem_mb": 527.79,
+    "conv2d_layers": 13,
+    "depthwise_conv_layers": 0,
+    "linear_layers": 3,
+    "embedding_layers": 0,
+    "norm_layers": 0,
+    "param_breakdown": {
+      "Linear": 123642856,
+      "Conv2d": 14714688
+    }
+  },
+  "stage_3_original_perf": {
+    "disk_size_mb": 527.81,
+    "p50_ms": 102.83,
+    "p95_ms": 107.79,
+    "throughput_fps": 9.8
+  },
+  "stage_4_selected_strategy": {
+    "prune_ratio": 0.4,
+    "quantization": "dynamic_int8",
+    "protect_sensitive_layers": true,
+    "rationale": "Over-parameterized VGG-style CNN with massive FC classifier layers. Aggressive 40% structured pruning + Dynamic INT8 on Linear layers slashes footprint by >4x."
+  },
+  "stage_5_compression_details": {
+    "physical_channel_pruning": true,
+    "pruned_layers_count": 11,
+    "protected_layers": [
+      "features.0",
+      "classifier.6"
+    ],
+    "weight_sparsity_pct": 0.01,
+    "applied_quantization": "Dynamic INT8 (Linear)"
+  },
+  "stage_6_compressed_perf": {
+    "disk_size_mb": 97.91,
+    "size_reduction_pct": 81.45,
+    "compression_ratio_x": 5.39,
+    "remaining_params": 5179032,
+    "speedup_x": 2.32,
+    "p50_ms": 38.87,
+    "p95_ms": 46.39,
+    "throughput_fps": 25.1,
+    "cosine_similarity": 0.7034,
+    "top1_agreement_pct": 0.0,
+    "mean_abs_logit_diff": 0.05139
+  },
+  "stage_7_artifact_path": "artifacts/universal/vgg16_compressed.pt",
+  "elapsed_sec": 10.55
+}

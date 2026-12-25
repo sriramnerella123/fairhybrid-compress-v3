@@ -1,0 +1,120 @@
+{
+  "timestamp": "2026-12-24 08:28:52",
+  "load_source": "Reconstructed ResNet-50 from state_dict",
+  "target_mode": "upload",
+  "target_value": "artifacts/teacher_e2.pt",
+  "model_profile": {
+    "detected_architecture": "ResNet-50 / ResNet",
+    "architecture_family": "CNN (Residual)",
+    "modality": "image",
+    "class_name": "ResNet",
+    "has_conv": true,
+    "has_attention": false,
+    "has_embedding": false,
+    "total_params": 23510081,
+    "trainable_params": 23510081,
+    "fp32_param_mem_mb": 89.68,
+    "conv2d_layers": 53,
+    "depthwise_conv_layers": 0,
+    "linear_layers": 1,
+    "embedding_layers": 0,
+    "norm_layers": 53,
+    "param_breakdown": {
+      "Conv2d": 23454912,
+      "BatchNorm2d": 53120,
+      "Linear": 2049
+    }
+  },
+  "vitals": {
+    "total_params": 23510081,
+    "conv_param_pct": 99.8,
+    "depthwise_conv_param_pct": 0.0,
+    "linear_param_pct": 0.0,
+    "embedding_param_pct": 0.0,
+    "norm_param_pct": 0.2,
+    "max_channel_or_hidden": 2048,
+    "low_energy_filters_lt75_med_pct": 8.0,
+    "low_energy_filters_lt50_med_pct": 2.1,
+    "weight_norm_cv": 0.193,
+    "all_zero_weights": false,
+    "sensitive_layers": [
+      "conv1",
+      "fc",
+      "layer1.0.downsample.0",
+      "layer2.0.downsample.0",
+      "layer3.0.downsample.0",
+      "layer4.0.downsample.0"
+    ],
+    "downsample_skip_count": 4
+  },
+  "baseline_perf": {
+    "disk_size_mb": 89.99,
+    "gmacs": 4.087,
+    "gflops": 8.174,
+    "p50_ms": 26.56,
+    "p95_ms": 37.51,
+    "throughput_fps": 34.6
+  },
+  "target_hardware": {
+    "os_name": "Linux",
+    "arch": "x86_64",
+    "cpu_name": "13th Gen Intel(R) Core(TM) i7-13700HX",
+    "logical_cores": 24,
+    "has_avx2": true,
+    "has_avx512_vnni": false,
+    "has_arm_dotprod": false,
+    "gpu_name": "NVIDIA GeForce RTX 5050 Laptop GPU",
+    "gpu_vram_mb": 8151,
+    "device_tier": "gpu_tensor"
+  },
+  "diagnosis": {
+    "suitability_label": "Highly Suitable",
+    "suitability_score": 87,
+    "recommended_actions": [
+      {
+        "action": "Fairness-Aware Structured Channel Pruning (CVaR-Taylor)",
+        "priority": "Primary",
+        "config": "35% pruning ratio, round_to=8, protect conv1 & fc",
+        "why": "99.8% of all 23.51M parameters sit in 53 standard Conv2d layers (0 fragile depthwise layers, 4.09 GMACs), with weight-norm CV=0.193 and 8.0% filters below 0.75\u00d7 layer median. Because this is a demographic/FairFace binary ResNet-50, CVaR-Taylor prevents deleting rare minority-sensitive channels.",
+        "expected_impact": "~59% parameter reduction (~9.6M params) & ~1.9\u20132.1\u00d7 faster CPU FP32 inference."
+      },
+      {
+        "action": "Static QDQ INT8 Quantization (with Sensitive-Layer Protection)",
+        "priority": "High",
+        "config": "Per-channel INT8 weights; protect stem & downsample skip connections in FP32",
+        "why": "99.8% of parameters are Conv2d layers (89.99 MB on disk) with 4 residual downsample skip connections that are most sensitive to rounding drift. On non-VNNI AVX2 CPUs like your host CPU, INT8 cuts disk footprint ~4\u00d7 (down to ~9.5\u201311.1 MB) but can run slower than pruned FP32 via software emulation. Benchmark FP32 vs INT8 before deploying.",
+        "expected_impact": "~3.3\u20133.9\u00d7 smaller vs. pruned FP32 (~8\u20139.5\u00d7 total vs. 90 MB teacher); keeping top 20% sensitive layers FP32 cuts flip drift sharply."
+      },
+      {
+        "action": "Knowledge Distillation (Teacher \u2192 Pruned Student)",
+        "priority": "High",
+        "config": "GroupDRO + Adaptive-Temperature KD (alpha_kd=0.40)",
+        "why": "Removing 35% of capacity from a 23.51M-parameter model (p95 baseline 37.51 ms) causes measurable decision-boundary shift without fine-tuning. Distilling soft logits from the original 90.0 MB teacher recovers lost accuracy and dark-knowledge calibration.",
+        "expected_impact": "Typically recovers 1\u20133+ pp accuracy lost during pruning and stabilizes subgroup TPR/FPR."
+      },
+      {
+        "action": "Cross-Runtime CPU & Hardware Benchmarking",
+        "priority": "High",
+        "config": "Compare PyTorch vs. ONNX Runtime (threads=4, batch=1 p50/p95) across FP32 & INT8",
+        "why": "Baseline eager PyTorch CPU p95 is 37.51 ms (34.6 img/s) on 13th Gen Intel(R) Core(TM) i7-13700HX (AVX2=True, VNNI=False) + NVIDIA GeForce RTX 5050 Laptop GPU. Theoretical FLOPs reductions do not map 1:1 to real latency\u2014especially on non-VNNI CPUs or kernel-launch-bound GPUs at batch=1\u2014so empirical p95 measurement is essential.",
+        "expected_impact": "Verifies true end-to-end speedup (ONNX Runtime alone often adds ~2\u00d7 over eager PyTorch on CPU)."
+      },
+      {
+        "action": "Uncertainty-Aware Sensitive-Layer Protection",
+        "priority": "Recommended",
+        "config": "Keep top ~20% KL-sensitive layers in FP32 (starting with conv1, fc, layer1.0.downsample.0)",
+        "why": "Early stem and skip-connection downsample layers (4 detected) amplify quantization error downstream across the residual trunk. Protecting them in FP32 costs minimal memory while preserving prediction stability.",
+        "expected_impact": "~70%+ fewer quantization prediction flips for only ~1\u20132 MB overhead."
+      }
+    ],
+    "warnings": [
+      "Host CPU (13th Gen Intel(R) Core(TM) i7-13700HX) lacks AVX-512 VNNI: Static QDQ INT8 saves ~4\u00d7 storage, but pruned FP32 ONNX is typically faster for CPU batch-1 latency."
+    ],
+    "prescription_for_engine": {
+      "prune_ratio": 0.35,
+      "quant": "dynamic_int8",
+      "goal": "balanced"
+    }
+  },
+  "elapsed_sec": 1.86
+}

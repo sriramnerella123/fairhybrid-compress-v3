@@ -1,0 +1,61 @@
+{
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "3.14.6",
+  "cpu": {
+    "model_name": "13th Gen Intel(R) Core(TM) i7-13700HX",
+    "logical_cores": 24,
+    "physical_cores": 16,
+    "ram_gb": 15.71,
+    "int8_simd_flags": {
+      "avx2": true,
+      "avx512f": false,
+      "avx512_vnni": false,
+      "avx_vnni": false,
+      "amx_int8": false,
+      "asimddp": false
+    }
+  },
+  "cuda_available": true,
+  "cuda_device": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "versions": {
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "onnx": "1.24.0",
+    "onnxruntime": "1.32.0"
+  },
+  "ort_providers": [
+    "AzureExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "int8_probe_status": "ok",
+  "resnet50_batch1_probe": {
+    "fp32": {
+      "t1": {
+        "size_mb": 89.52,
+        "p50_ms": 59.3,
+        "p95_ms": 62.51,
+        "mean_ms": 59.48
+      },
+      "t4": {
+        "size_mb": 89.52,
+        "p50_ms": 17.06,
+        "p95_ms": 17.76,
+        "mean_ms": 17.12
+      }
+    },
+    "int8_s8s8": {
+      "t1": {
+        "size_mb": 22.64,
+        "p50_ms": 77.1,
+        "p95_ms": 80.77,
+        "mean_ms": 77.37
+      },
+      "t4": {
+        "size_mb": 22.64,
+        "p50_ms": 31.33,
+        "p95_ms": 33.58,
+        "mean_ms": 31.6
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+hardware,isa,selected_config,precision,size_mb,latency_ms,b7a_fp32_ms,b7a_int8_ms,int8_vs_fp32_verdict,test_acc,test_eodd,energy_mj_per_img,hw_score_100,data_source
+Intel CPU,AVX2 (no AVX-512 VNNI),B7a Uniform INT8,Static QDQ INT8,9.51,9.86,8.87,9.86,INT8 Slower (1.11x),0.8124,0.1449,182.2,75.7,Measured (Intel ONNX 4T)
+AMD CPU,AVX-512 VNNI,B7a Uniform INT8,Static QDQ INT8,9.51,4.95,8.16,4.95,INT8 Faster (1.65x),0.8124,0.1449,79.1,80.1,Roofline-Projected
+NVIDIA GPU,CUDA / BF16 & FP16 Tensor Cores,B7a Uniform INT8,Static QDQ INT8,9.51,0.69,0.96,0.69,INT8 Faster (1.39x),0.8124,0.1449,47.5,80.1,Roofline-Projected
+ARM processor,ARM NEON DotProd (asimddp),B7a Uniform INT8,Static QDQ INT8,9.51,14.86,27.5,14.86,INT8 Faster (1.85x),0.8124,0.1449,103.6,80.1,Roofline-Projected
+Mobile device,ARMv9 NEON DotProd / I8MM,B7a Uniform INT8,Static QDQ INT8,9.51,9.42,19.78,9.42,INT8 Faster (2.10x),0.8124,0.1449,39.6,80.1,Roofline-Projected
+Edge AI device,INT8 Systolic / Tensor NPU,B7a Uniform INT8,Static QDQ INT8,9.51,3.99,12.77,3.99,INT8 Faster (3.20x),0.8124,0.1449,32.7,80.1,Roofline-Projected

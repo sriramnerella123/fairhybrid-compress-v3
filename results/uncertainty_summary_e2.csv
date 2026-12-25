@@ -1,0 +1,4 @@
+variant,est_size_mb,test_acc,test_wga,test_eodd,flip_rate_vs_fp32,mean_entropy,mean_kl_vs_fp32,ece,high_unc_rate,acc_after_10pct_defer,eodd_after_10pct_defer
+B7a FP32 (Reference),36.65,0.8126,0.7904,0.141,0.0,0.2921,0.0,0.0554,0.2888,0.8427,0.1327
+B7a Naive Uniform INT8,9.33,0.8124,0.7899,0.1449,0.0193,0.2945,0.00304,0.0566,0.2909,0.841,0.1361
+B7a Uncertainty-Protected INT8 (Top 20% FP32),11.06,0.8113,0.788,0.1429,0.0051,0.2923,0.00024,0.0564,0.2891,0.8423,0.1345

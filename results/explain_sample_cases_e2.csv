@@ -1,0 +1,76 @@
+sample_id,category,race,gender,true_label,b0_prob,b1_prob,b7a_prob,b1_shift,b7a_shift,explanation
+27773,B1 Regression Prevented by B7a,East Asian,Male,1,0.784,0.015,0.951,-0.769,0.167,Conventional pruning broke this prediction; CVaR-Taylor protected its minority channels.
+83813,B1 Regression Prevented by B7a,White,Female,1,0.951,0.04,0.97,-0.911,0.019,Conventional pruning broke this prediction; CVaR-Taylor protected its minority channels.
+77365,B1 Regression Prevented by B7a,Middle Eastern,Female,0,0.003,0.945,0.038,0.942,0.036,Conventional pruning broke this prediction; CVaR-Taylor protected its minority channels.
+92721,B1 Regression Prevented by B7a,White,Female,0,0.023,0.96,0.056,0.937,0.033,Conventional pruning broke this prediction; CVaR-Taylor protected its minority channels.
+14692,B7a Correction over B0,Black,Male,0,0.762,0.958,0.059,0.196,-0.703,FairHybrid pruning + GroupDRO distillation corrected Teacher B0 error.
+93379,B7a Regression vs B0,Southeast Asian,Male,1,0.999,0.96,0.068,-0.039,-0.932,Channel removal shifted decision boundary across 0.5 threshold.
+7216,B1 Regression Prevented by B7a,White,Male,1,0.622,0.058,0.947,-0.563,0.326,Conventional pruning broke this prediction; CVaR-Taylor protected its minority channels.
+11886,B1 Regression Prevented by B7a,White,Male,0,0.015,0.916,0.028,0.902,0.014,Conventional pruning broke this prediction; CVaR-Taylor protected its minority channels.
+18142,B7a Correction over B0,White,Female,0,0.884,0.974,0.095,0.09,-0.789,FairHybrid pruning + GroupDRO distillation corrected Teacher B0 error.
+32807,B1 Regression Prevented by B7a,Middle Eastern,Male,1,0.772,0.01,0.887,-0.762,0.115,Conventional pruning broke this prediction; CVaR-Taylor protected its minority channels.
+39161,B7a Correction over B0,White,Female,1,0.082,0.019,0.895,-0.063,0.813,FairHybrid pruning + GroupDRO distillation corrected Teacher B0 error.
+54596,B7a Correction over B0,White,Male,0,0.629,0.952,0.085,0.323,-0.544,FairHybrid pruning + GroupDRO distillation corrected Teacher B0 error.
+14131,B7a Regression vs B0,Indian,Male,1,0.804,0.951,0.085,0.147,-0.719,Channel removal shifted decision boundary across 0.5 threshold.
+115,B1 Regression Prevented by B7a,Latino_Hispanic,Female,0,0.037,0.942,0.084,0.905,0.047,Conventional pruning broke this prediction; CVaR-Taylor protected its minority channels.
+61211,B1 Regression Prevented by B7a,Middle Eastern,Female,0,0.006,0.911,0.053,0.906,0.048,Conventional pruning broke this prediction; CVaR-Taylor protected its minority channels.
+27777,B7a Correction over B0,White,Female,0,0.548,0.895,0.04,0.347,-0.508,FairHybrid pruning + GroupDRO distillation corrected Teacher B0 error.
+39547,B1 Regression Prevented by B7a,Black,Male,0,0.0,0.936,0.086,0.936,0.086,Conventional pruning broke this prediction; CVaR-Taylor protected its minority channels.
+50253,B1 Regression Prevented by B7a,Middle Eastern,Male,1,0.995,0.116,0.96,-0.879,-0.035,Conventional pruning broke this prediction; CVaR-Taylor protected its minority channels.
+41415,B1 Regression Prevented by B7a,White,Male,0,0.004,0.855,0.011,0.851,0.008,Conventional pruning broke this prediction; CVaR-Taylor protected its minority channels.
+82806,B1 Regression Prevented by B7a,Latino_Hispanic,Male,1,0.651,0.111,0.954,-0.54,0.303,Conventional pruning broke this prediction; CVaR-Taylor protected its minority channels.
+16499,B7a Correction over B0,Indian,Male,1,0.292,0.07,0.911,-0.222,0.619,FairHybrid pruning + GroupDRO distillation corrected Teacher B0 error.
+22943,B7a Correction over B0,Middle Eastern,Female,0,0.892,0.988,0.15,0.097,-0.742,FairHybrid pruning + GroupDRO distillation corrected Teacher B0 error.
+86959,B7a Regression vs B0,East Asian,Female,0,0.266,0.079,0.912,-0.187,0.647,Channel removal shifted decision boundary across 0.5 threshold.
+60964,B7a Regression vs B0,East Asian,Male,1,0.921,0.89,0.059,-0.03,-0.862,Channel removal shifted decision boundary across 0.5 threshold.
+42574,B7a Regression vs B0,White,Male,1,0.642,0.993,0.162,0.351,-0.479,Channel removal shifted decision boundary across 0.5 threshold.
+14055,B7a Regression vs B0,Black,Female,0,0.009,0.042,0.871,0.034,0.862,Channel removal shifted decision boundary across 0.5 threshold.
+54287,B1 Regression Prevented by B7a,East Asian,Male,0,0.442,0.871,0.045,0.43,-0.397,Conventional pruning broke this prediction; CVaR-Taylor protected its minority channels.
+72847,B7a Correction over B0,Southeast Asian,Male,0,0.583,0.869,0.042,0.286,-0.541,FairHybrid pruning + GroupDRO distillation corrected Teacher B0 error.
+64139,B1 Regression Prevented by B7a,Southeast Asian,Male,1,0.989,0.167,0.991,-0.822,0.003,Conventional pruning broke this prediction; CVaR-Taylor protected its minority channels.
+33548,B1 Regression Prevented by B7a,Black,Male,0,0.401,0.884,0.062,0.483,-0.339,Conventional pruning broke this prediction; CVaR-Taylor protected its minority channels.
+81272,B7a Correction over B0,Latino_Hispanic,Female,0,0.826,0.929,0.108,0.104,-0.717,FairHybrid pruning + GroupDRO distillation corrected Teacher B0 error.
+97431,B1 Regression Prevented by B7a,Middle Eastern,Male,0,0.038,0.88,0.06,0.842,0.022,Conventional pruning broke this prediction; CVaR-Taylor protected its minority channels.
+28125,B7a Regression vs B0,Black,Male,0,0.028,0.018,0.837,-0.01,0.809,Channel removal shifted decision boundary across 0.5 threshold.
+3663,B1 Regression Prevented by B7a,White,Female,0,0.01,0.826,0.008,0.815,-0.003,Conventional pruning broke this prediction; CVaR-Taylor protected its minority channels.
+78430,B7a Correction over B0,White,Male,0,0.98,0.937,0.121,-0.043,-0.859,FairHybrid pruning + GroupDRO distillation corrected Teacher B0 error.
+41683,B7a Regression vs B0,Southeast Asian,Female,1,0.515,0.905,0.09,0.39,-0.425,Channel removal shifted decision boundary across 0.5 threshold.
+71204,B1 Regression Prevented by B7a,Indian,Male,0,0.311,0.877,0.065,0.566,-0.246,Conventional pruning broke this prediction; CVaR-Taylor protected its minority channels.
+56723,B7a Correction over B0,White,Female,0,0.855,0.875,0.068,0.02,-0.787,FairHybrid pruning + GroupDRO distillation corrected Teacher B0 error.
+56674,B7a Regression vs B0,Middle Eastern,Male,1,0.682,0.899,0.091,0.217,-0.59,Channel removal shifted decision boundary across 0.5 threshold.
+88591,B7a Regression vs B0,Southeast Asian,Female,1,0.683,0.928,0.123,0.246,-0.559,Channel removal shifted decision boundary across 0.5 threshold.
+38798,B7a Correction over B0,Middle Eastern,Female,1,0.202,0.073,0.877,-0.129,0.676,FairHybrid pruning + GroupDRO distillation corrected Teacher B0 error.
+76453,B1 Regression Prevented by B7a,White,Female,1,0.52,0.067,0.871,-0.453,0.352,Conventional pruning broke this prediction; CVaR-Taylor protected its minority channels.
+12796,B7a Regression vs B0,Southeast Asian,Male,0,0.178,0.11,0.912,-0.068,0.735,Channel removal shifted decision boundary across 0.5 threshold.
+46896,B7a Regression vs B0,Latino_Hispanic,Female,1,0.947,0.921,0.121,-0.027,-0.827,Channel removal shifted decision boundary across 0.5 threshold.
+54690,B7a Correction over B0,Middle Eastern,Female,0,0.938,0.886,0.088,-0.052,-0.851,FairHybrid pruning + GroupDRO distillation corrected Teacher B0 error.
+68178,B7a Correction over B0,Latino_Hispanic,Male,1,0.129,0.107,0.905,-0.022,0.776,FairHybrid pruning + GroupDRO distillation corrected Teacher B0 error.
+74548,B7a Regression vs B0,Latino_Hispanic,Male,0,0.066,0.037,0.832,-0.028,0.767,Channel removal shifted decision boundary across 0.5 threshold.
+59338,B1 Regression Prevented by B7a,East Asian,Male,1,0.996,0.158,0.953,-0.837,-0.042,Conventional pruning broke this prediction; CVaR-Taylor protected its minority channels.
+41826,B1 Regression Prevented by B7a,Indian,Male,1,0.962,0.19,0.984,-0.772,0.022,Conventional pruning broke this prediction; CVaR-Taylor protected its minority channels.
+12399,B1 Regression Prevented by B7a,White,Male,0,0.227,0.822,0.028,0.595,-0.198,Conventional pruning broke this prediction; CVaR-Taylor protected its minority channels.
+8227,B1 Regression Prevented by B7a,White,Female,0,0.008,0.983,0.191,0.975,0.183,Conventional pruning broke this prediction; CVaR-Taylor protected its minority channels.
+78051,B7a Correction over B0,White,Male,0,0.953,0.933,0.141,-0.02,-0.812,FairHybrid pruning + GroupDRO distillation corrected Teacher B0 error.
+12453,B1 Regression Prevented by B7a,Southeast Asian,Female,1,0.993,0.005,0.797,-0.988,-0.196,Conventional pruning broke this prediction; CVaR-Taylor protected its minority channels.
+48966,B7a Regression vs B0,White,Male,0,0.041,0.015,0.804,-0.027,0.763,Channel removal shifted decision boundary across 0.5 threshold.
+30725,B7a Correction over B0,Latino_Hispanic,Female,0,0.986,0.956,0.167,-0.03,-0.819,FairHybrid pruning + GroupDRO distillation corrected Teacher B0 error.
+42851,B7a Regression vs B0,Southeast Asian,Male,0,0.028,0.075,0.862,0.047,0.834,Channel removal shifted decision boundary across 0.5 threshold.
+76503,B7a Regression vs B0,Middle Eastern,Male,1,0.578,0.98,0.197,0.401,-0.382,Channel removal shifted decision boundary across 0.5 threshold.
+75928,B7a Regression vs B0,Latino_Hispanic,Female,0,0.171,0.05,0.832,-0.121,0.661,Channel removal shifted decision boundary across 0.5 threshold.
+24947,B7a Correction over B0,Latino_Hispanic,Female,0,0.993,0.788,0.009,-0.205,-0.985,FairHybrid pruning + GroupDRO distillation corrected Teacher B0 error.
+93363,B7a Correction over B0,Black,Female,0,0.922,0.917,0.14,-0.005,-0.782,FairHybrid pruning + GroupDRO distillation corrected Teacher B0 error.
+36360,B7a Regression vs B0,White,Male,1,0.605,0.95,0.174,0.345,-0.431,Channel removal shifted decision boundary across 0.5 threshold.
+84279,B7a Correction over B0,Southeast Asian,Male,0,0.941,0.914,0.138,-0.027,-0.803,FairHybrid pruning + GroupDRO distillation corrected Teacher B0 error.
+85477,B7a Regression vs B0,Southeast Asian,Male,0,0.016,0.03,0.804,0.013,0.788,Channel removal shifted decision boundary across 0.5 threshold.
+84642,B7a Regression vs B0,Black,Male,1,0.983,0.838,0.066,-0.145,-0.917,Channel removal shifted decision boundary across 0.5 threshold.
+90888,B7a Regression vs B0,East Asian,Female,1,0.995,0.969,0.203,-0.025,-0.792,Channel removal shifted decision boundary across 0.5 threshold.
+49807,B7a Regression vs B0,Southeast Asian,Female,0,0.482,0.035,0.801,-0.447,0.318,Channel removal shifted decision boundary across 0.5 threshold.
+19210,B7a Correction over B0,Southeast Asian,Male,1,0.078,0.032,0.794,-0.046,0.716,FairHybrid pruning + GroupDRO distillation corrected Teacher B0 error.
+63098,B7a Regression vs B0,Middle Eastern,Male,1,0.534,0.91,0.148,0.376,-0.386,Channel removal shifted decision boundary across 0.5 threshold.
+23843,B7a Correction over B0,Latino_Hispanic,Male,0,0.809,0.881,0.123,0.072,-0.686,FairHybrid pruning + GroupDRO distillation corrected Teacher B0 error.
+46441,B7a Regression vs B0,Latino_Hispanic,Male,1,0.944,0.893,0.137,-0.051,-0.808,Channel removal shifted decision boundary across 0.5 threshold.
+87656,B7a Regression vs B0,Middle Eastern,Female,1,0.929,0.951,0.196,0.022,-0.734,Channel removal shifted decision boundary across 0.5 threshold.
+17281,B7a Correction over B0,East Asian,Male,0,0.645,0.924,0.17,0.279,-0.475,FairHybrid pruning + GroupDRO distillation corrected Teacher B0 error.
+73270,B7a Correction over B0,Southeast Asian,Male,1,0.26,0.14,0.886,-0.119,0.626,FairHybrid pruning + GroupDRO distillation corrected Teacher B0 error.
+68334,B7a Correction over B0,Black,Male,0,0.873,0.985,0.245,0.112,-0.628,FairHybrid pruning + GroupDRO distillation corrected Teacher B0 error.
+46204,B7a Correction over B0,Latino_Hispanic,Female,1,0.114,0.012,0.751,-0.103,0.636,FairHybrid pruning + GroupDRO distillation corrected Teacher B0 error.

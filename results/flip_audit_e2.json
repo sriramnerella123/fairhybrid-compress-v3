@@ -1,0 +1,470 @@
+{
+  "B1_s42": {
+    "overall_total_flips": 67,
+    "overall_flip_rate": 0.067,
+    "overall_1_to_0": 31,
+    "overall_0_to_1": 36,
+    "by_group": [
+      {
+        "group": "East Asian",
+        "n": 136,
+        "total_flips": 11,
+        "flip_rate": 0.08088,
+        "flips_1_to_0": 3,
+        "flips_0_to_1": 8,
+        "fp32_acc": 0.8309,
+        "quant_acc": 0.8088
+      },
+      {
+        "group": "Indian",
+        "n": 130,
+        "total_flips": 7,
+        "flip_rate": 0.05385,
+        "flips_1_to_0": 4,
+        "flips_0_to_1": 3,
+        "fp32_acc": 0.8615,
+        "quant_acc": 0.8077
+      },
+      {
+        "group": "Black",
+        "n": 149,
+        "total_flips": 15,
+        "flip_rate": 0.10067,
+        "flips_1_to_0": 10,
+        "flips_0_to_1": 5,
+        "fp32_acc": 0.8188,
+        "quant_acc": 0.8121
+      },
+      {
+        "group": "White",
+        "n": 176,
+        "total_flips": 9,
+        "flip_rate": 0.05114,
+        "flips_1_to_0": 3,
+        "flips_0_to_1": 6,
+        "fp32_acc": 0.8011,
+        "quant_acc": 0.7727
+      },
+      {
+        "group": "Middle Eastern",
+        "n": 110,
+        "total_flips": 12,
+        "flip_rate": 0.10909,
+        "flips_1_to_0": 7,
+        "flips_0_to_1": 5,
+        "fp32_acc": 0.7727,
+        "quant_acc": 0.7909
+      },
+      {
+        "group": "Latino_Hispanic",
+        "n": 162,
+        "total_flips": 10,
+        "flip_rate": 0.06173,
+        "flips_1_to_0": 3,
+        "flips_0_to_1": 7,
+        "fp32_acc": 0.8519,
+        "quant_acc": 0.8272
+      },
+      {
+        "group": "Southeast Asian",
+        "n": 137,
+        "total_flips": 3,
+        "flip_rate": 0.0219,
+        "flips_1_to_0": 1,
+        "flips_0_to_1": 2,
+        "fp32_acc": 0.7737,
+        "quant_acc": 0.781
+      }
+    ]
+  },
+  "B2_s42": {
+    "overall_total_flips": 62,
+    "overall_flip_rate": 0.062,
+    "overall_1_to_0": 14,
+    "overall_0_to_1": 48,
+    "by_group": [
+      {
+        "group": "East Asian",
+        "n": 136,
+        "total_flips": 5,
+        "flip_rate": 0.03676,
+        "flips_1_to_0": 0,
+        "flips_0_to_1": 5,
+        "fp32_acc": 0.7941,
+        "quant_acc": 0.8162
+      },
+      {
+        "group": "Indian",
+        "n": 130,
+        "total_flips": 4,
+        "flip_rate": 0.03077,
+        "flips_1_to_0": 1,
+        "flips_0_to_1": 3,
+        "fp32_acc": 0.8692,
+        "quant_acc": 0.8692
+      },
+      {
+        "group": "Black",
+        "n": 149,
+        "total_flips": 9,
+        "flip_rate": 0.0604,
+        "flips_1_to_0": 3,
+        "flips_0_to_1": 6,
+        "fp32_acc": 0.8322,
+        "quant_acc": 0.7987
+      },
+      {
+        "group": "White",
+        "n": 176,
+        "total_flips": 11,
+        "flip_rate": 0.0625,
+        "flips_1_to_0": 1,
+        "flips_0_to_1": 10,
+        "fp32_acc": 0.8011,
+        "quant_acc": 0.7955
+      },
+      {
+        "group": "Middle Eastern",
+        "n": 110,
+        "total_flips": 14,
+        "flip_rate": 0.12727,
+        "flips_1_to_0": 3,
+        "flips_0_to_1": 11,
+        "fp32_acc": 0.8091,
+        "quant_acc": 0.7545
+      },
+      {
+        "group": "Latino_Hispanic",
+        "n": 162,
+        "total_flips": 9,
+        "flip_rate": 0.05556,
+        "flips_1_to_0": 2,
+        "flips_0_to_1": 7,
+        "fp32_acc": 0.8333,
+        "quant_acc": 0.8025
+      },
+      {
+        "group": "Southeast Asian",
+        "n": 137,
+        "total_flips": 10,
+        "flip_rate": 0.07299,
+        "flips_1_to_0": 4,
+        "flips_0_to_1": 6,
+        "fp32_acc": 0.8394,
+        "quant_acc": 0.7956
+      }
+    ]
+  },
+  "B3_s42": {
+    "overall_total_flips": 62,
+    "overall_flip_rate": 0.062,
+    "overall_1_to_0": 27,
+    "overall_0_to_1": 35,
+    "by_group": [
+      {
+        "group": "East Asian",
+        "n": 136,
+        "total_flips": 10,
+        "flip_rate": 0.07353,
+        "flips_1_to_0": 6,
+        "flips_0_to_1": 4,
+        "fp32_acc": 0.8382,
+        "quant_acc": 0.8382
+      },
+      {
+        "group": "Indian",
+        "n": 130,
+        "total_flips": 7,
+        "flip_rate": 0.05385,
+        "flips_1_to_0": 2,
+        "flips_0_to_1": 5,
+        "fp32_acc": 0.8692,
+        "quant_acc": 0.8615
+      },
+      {
+        "group": "Black",
+        "n": 149,
+        "total_flips": 5,
+        "flip_rate": 0.03356,
+        "flips_1_to_0": 2,
+        "flips_0_to_1": 3,
+        "fp32_acc": 0.8255,
+        "quant_acc": 0.8188
+      },
+      {
+        "group": "White",
+        "n": 176,
+        "total_flips": 13,
+        "flip_rate": 0.07386,
+        "flips_1_to_0": 3,
+        "flips_0_to_1": 10,
+        "fp32_acc": 0.7841,
+        "quant_acc": 0.8011
+      },
+      {
+        "group": "Middle Eastern",
+        "n": 110,
+        "total_flips": 14,
+        "flip_rate": 0.12727,
+        "flips_1_to_0": 9,
+        "flips_0_to_1": 5,
+        "fp32_acc": 0.7636,
+        "quant_acc": 0.8
+      },
+      {
+        "group": "Latino_Hispanic",
+        "n": 162,
+        "total_flips": 6,
+        "flip_rate": 0.03704,
+        "flips_1_to_0": 3,
+        "flips_0_to_1": 3,
+        "fp32_acc": 0.8519,
+        "quant_acc": 0.8395
+      },
+      {
+        "group": "Southeast Asian",
+        "n": 137,
+        "total_flips": 7,
+        "flip_rate": 0.05109,
+        "flips_1_to_0": 2,
+        "flips_0_to_1": 5,
+        "fp32_acc": 0.8394,
+        "quant_acc": 0.8321
+      }
+    ]
+  },
+  "B5_s42": {
+    "overall_total_flips": 56,
+    "overall_flip_rate": 0.056,
+    "overall_1_to_0": 18,
+    "overall_0_to_1": 38,
+    "by_group": [
+      {
+        "group": "East Asian",
+        "n": 136,
+        "total_flips": 7,
+        "flip_rate": 0.05147,
+        "flips_1_to_0": 2,
+        "flips_0_to_1": 5,
+        "fp32_acc": 0.8088,
+        "quant_acc": 0.7868
+      },
+      {
+        "group": "Indian",
+        "n": 130,
+        "total_flips": 4,
+        "flip_rate": 0.03077,
+        "flips_1_to_0": 1,
+        "flips_0_to_1": 3,
+        "fp32_acc": 0.8462,
+        "quant_acc": 0.8462
+      },
+      {
+        "group": "Black",
+        "n": 149,
+        "total_flips": 11,
+        "flip_rate": 0.07383,
+        "flips_1_to_0": 4,
+        "flips_0_to_1": 7,
+        "fp32_acc": 0.7919,
+        "quant_acc": 0.7987
+      },
+      {
+        "group": "White",
+        "n": 176,
+        "total_flips": 13,
+        "flip_rate": 0.07386,
+        "flips_1_to_0": 5,
+        "flips_0_to_1": 8,
+        "fp32_acc": 0.7841,
+        "quant_acc": 0.7898
+      },
+      {
+        "group": "Middle Eastern",
+        "n": 110,
+        "total_flips": 6,
+        "flip_rate": 0.05455,
+        "flips_1_to_0": 2,
+        "flips_0_to_1": 4,
+        "fp32_acc": 0.8182,
+        "quant_acc": 0.8182
+      },
+      {
+        "group": "Latino_Hispanic",
+        "n": 162,
+        "total_flips": 7,
+        "flip_rate": 0.04321,
+        "flips_1_to_0": 2,
+        "flips_0_to_1": 5,
+        "fp32_acc": 0.8519,
+        "quant_acc": 0.821
+      },
+      {
+        "group": "Southeast Asian",
+        "n": 137,
+        "total_flips": 8,
+        "flip_rate": 0.05839,
+        "flips_1_to_0": 2,
+        "flips_0_to_1": 6,
+        "fp32_acc": 0.7883,
+        "quant_acc": 0.7737
+      }
+    ]
+  },
+  "B6_s42": {
+    "overall_total_flips": 54,
+    "overall_flip_rate": 0.054,
+    "overall_1_to_0": 18,
+    "overall_0_to_1": 36,
+    "by_group": [
+      {
+        "group": "East Asian",
+        "n": 136,
+        "total_flips": 6,
+        "flip_rate": 0.04412,
+        "flips_1_to_0": 1,
+        "flips_0_to_1": 5,
+        "fp32_acc": 0.8235,
+        "quant_acc": 0.8382
+      },
+      {
+        "group": "Indian",
+        "n": 130,
+        "total_flips": 5,
+        "flip_rate": 0.03846,
+        "flips_1_to_0": 1,
+        "flips_0_to_1": 4,
+        "fp32_acc": 0.8615,
+        "quant_acc": 0.8692
+      },
+      {
+        "group": "Black",
+        "n": 149,
+        "total_flips": 5,
+        "flip_rate": 0.03356,
+        "flips_1_to_0": 1,
+        "flips_0_to_1": 4,
+        "fp32_acc": 0.8054,
+        "quant_acc": 0.8121
+      },
+      {
+        "group": "White",
+        "n": 176,
+        "total_flips": 12,
+        "flip_rate": 0.06818,
+        "flips_1_to_0": 4,
+        "flips_0_to_1": 8,
+        "fp32_acc": 0.7898,
+        "quant_acc": 0.7784
+      },
+      {
+        "group": "Middle Eastern",
+        "n": 110,
+        "total_flips": 9,
+        "flip_rate": 0.08182,
+        "flips_1_to_0": 5,
+        "flips_0_to_1": 4,
+        "fp32_acc": 0.8455,
+        "quant_acc": 0.8
+      },
+      {
+        "group": "Latino_Hispanic",
+        "n": 162,
+        "total_flips": 7,
+        "flip_rate": 0.04321,
+        "flips_1_to_0": 3,
+        "flips_0_to_1": 4,
+        "fp32_acc": 0.8642,
+        "quant_acc": 0.8457
+      },
+      {
+        "group": "Southeast Asian",
+        "n": 137,
+        "total_flips": 10,
+        "flip_rate": 0.07299,
+        "flips_1_to_0": 3,
+        "flips_0_to_1": 7,
+        "fp32_acc": 0.8175,
+        "quant_acc": 0.8175
+      }
+    ]
+  },
+  "B7a_s42": {
+    "overall_total_flips": 50,
+    "overall_flip_rate": 0.05,
+    "overall_1_to_0": 12,
+    "overall_0_to_1": 38,
+    "by_group": [
+      {
+        "group": "East Asian",
+        "n": 136,
+        "total_flips": 3,
+        "flip_rate": 0.02206,
+        "flips_1_to_0": 0,
+        "flips_0_to_1": 3,
+        "fp32_acc": 0.8088,
+        "quant_acc": 0.8162
+      },
+      {
+        "group": "Indian",
+        "n": 130,
+        "total_flips": 9,
+        "flip_rate": 0.06923,
+        "flips_1_to_0": 3,
+        "flips_0_to_1": 6,
+        "fp32_acc": 0.8846,
+        "quant_acc": 0.8769
+      },
+      {
+        "group": "Black",
+        "n": 149,
+        "total_flips": 3,
+        "flip_rate": 0.02013,
+        "flips_1_to_0": 1,
+        "flips_0_to_1": 2,
+        "fp32_acc": 0.8255,
+        "quant_acc": 0.8188
+      },
+      {
+        "group": "White",
+        "n": 176,
+        "total_flips": 13,
+        "flip_rate": 0.07386,
+        "flips_1_to_0": 3,
+        "flips_0_to_1": 10,
+        "fp32_acc": 0.7898,
+        "quant_acc": 0.7955
+      },
+      {
+        "group": "Middle Eastern",
+        "n": 110,
+        "total_flips": 7,
+        "flip_rate": 0.06364,
+        "flips_1_to_0": 2,
+        "flips_0_to_1": 5,
+        "fp32_acc": 0.8182,
+        "quant_acc": 0.8091
+      },
+      {
+        "group": "Latino_Hispanic",
+        "n": 162,
+        "total_flips": 11,
+        "flip_rate": 0.0679,
+        "flips_1_to_0": 2,
+        "flips_0_to_1": 9,
+        "fp32_acc": 0.858,
+        "quant_acc": 0.8642
+      },
+      {
+        "group": "Southeast Asian",
+        "n": 137,
+        "total_flips": 4,
+        "flip_rate": 0.0292,
+        "flips_1_to_0": 1,
+        "flips_0_to_1": 3,
+        "fp32_acc": 0.8102,
+        "quant_acc": 0.8248
+      }
+    ]
+  }
+}

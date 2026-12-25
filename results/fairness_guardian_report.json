@@ -1,0 +1,271 @@
+{
+  "mode": "demographic_fairness",
+  "severity": "BLOCK",
+  "candidate": "B1 (Conventional Pruned)",
+  "baseline": "B0 (Teacher FP32)",
+  "technique": "35% Magnitude Pruning (No Fairness Loss)",
+  "artifact_path": "artifacts/B1_e2_s42_confirm.pt",
+  "size_mb": 36.65,
+  "metrics_table": [
+    {
+      "Metric": "Overall Accuracy (\u2191)",
+      "Before (B0 Teacher)": 0.8162,
+      "Before 95% CI": "[0.8108, 0.8220]",
+      "After (Compressed)": 0.8118,
+      "After 95% CI": "[0.8064, 0.8171]",
+      "Delta (After - Before)": -0.0044,
+      "CI Type": "Bootstrap (B=1,000)"
+    },
+    {
+      "Metric": "Worst-Group Accuracy / WGA (\u2191)",
+      "Before (B0 Teacher)": 0.7974,
+      "Before 95% CI": "[0.7811, 0.8049]",
+      "After (Compressed)": 0.7853,
+      "After 95% CI": "[0.7716, 0.7977]",
+      "Delta (After - Before)": -0.0121,
+      "CI Type": "Bootstrap (B=1,000)"
+    },
+    {
+      "Metric": "Equalized Odds / EOdd (\u2193)",
+      "Before (B0 Teacher)": 0.1452,
+      "Before 95% CI": "[0.1216, 0.1783]",
+      "After (Compressed)": 0.1658,
+      "After 95% CI": "[0.1422, 0.2047]",
+      "Delta (After - Before)": 0.0206,
+      "CI Type": "Bootstrap (B=1,000)"
+    },
+    {
+      "Metric": "Equal Opportunity / EOpp1 (\u2193)",
+      "Before (B0 Teacher)": 0.1452,
+      "Before 95% CI": "[0.1165, 0.1783]",
+      "After (Compressed)": 0.1658,
+      "After 95% CI": "[0.1359, 0.2047]",
+      "Delta (After - Before)": 0.0206,
+      "CI Type": "Bootstrap (B=1,000)"
+    },
+    {
+      "Metric": "Intersectional WGA \u2014 14 Groups (\u2191)",
+      "Before (B0 Teacher)": 0.7956,
+      "Before 95% CI": "\u2014",
+      "After (Compressed)": 0.792,
+      "After 95% CI": "\u2014",
+      "Delta (After - Before)": -0.0036,
+      "CI Type": "14-Group Test Audit"
+    },
+    {
+      "Metric": "Intersectional EOdd \u2014 14 Groups (\u2193)",
+      "Before (B0 Teacher)": 0.2687,
+      "Before 95% CI": "\u2014",
+      "After (Compressed)": 0.2757,
+      "After 95% CI": "\u2014",
+      "Delta (After - Before)": 0.007,
+      "CI Type": "14-Group Test Audit"
+    }
+  ],
+  "subgroup_table": [
+    {
+      "Subgroup": "East Asian",
+      "n": 2769,
+      "Before Acc (B0)": 0.7974,
+      "After Acc": 0.7992,
+      "Acc Delta": 0.0018,
+      "After Acc 95% CI": "[0.7833, 0.8137]",
+      "TPR Delta": -0.0298,
+      "FPR Delta": -0.018,
+      "Flag": "OK"
+    },
+    {
+      "Subgroup": "Indian",
+      "n": 2766,
+      "Before Acc (B0)": 0.8341,
+      "After Acc": 0.825,
+      "Acc Delta": -0.0091,
+      "After Acc 95% CI": "[0.8109, 0.8395]",
+      "TPR Delta": -0.0244,
+      "FPR Delta": -0.0057,
+      "Flag": "WATCH"
+    },
+    {
+      "Subgroup": "Black",
+      "n": 2758,
+      "Before Acc (B0)": 0.8122,
+      "After Acc": 0.8071,
+      "Acc Delta": -0.0051,
+      "After Acc 95% CI": "[0.7912, 0.8213]",
+      "TPR Delta": -0.0265,
+      "FPR Delta": -0.0107,
+      "Flag": "OK"
+    },
+    {
+      "Subgroup": "White",
+      "n": 3722,
+      "Before Acc (B0)": 0.7993,
+      "After Acc": 0.7853,
+      "Acc Delta": -0.014,
+      "After Acc 95% CI": "[0.7722, 0.7990]",
+      "TPR Delta": -0.0121,
+      "FPR Delta": 0.016,
+      "Flag": "WATCH"
+    },
+    {
+      "Subgroup": "Middle Eastern",
+      "n": 2085,
+      "Before Acc (B0)": 0.8259,
+      "After Acc": 0.8259,
+      "Acc Delta": 0.0,
+      "After Acc 95% CI": "[0.8096, 0.8417]",
+      "TPR Delta": -0.0092,
+      "FPR Delta": -0.0124,
+      "Flag": "OK"
+    },
+    {
+      "Subgroup": "Latino_Hispanic",
+      "n": 2998,
+      "Before Acc (B0)": 0.8316,
+      "After Acc": 0.8279,
+      "Acc Delta": -0.0037,
+      "After Acc 95% CI": "[0.8149, 0.8409]",
+      "TPR Delta": -0.0132,
+      "FPR Delta": -0.0052,
+      "Flag": "OK"
+    },
+    {
+      "Subgroup": "Southeast Asian",
+      "n": 2442,
+      "Before Acc (B0)": 0.8206,
+      "After Acc": 0.8247,
+      "Acc Delta": 0.0041,
+      "After Acc 95% CI": "[0.8100, 0.8403]",
+      "TPR Delta": 0.0032,
+      "FPR Delta": -0.0046,
+      "Flag": "OK"
+    }
+  ],
+  "intersectional_delta_table": [
+    {
+      "race": "White",
+      "gender": "Female",
+      "b0_acc": 0.7837,
+      "after_acc": 0.7593,
+      "acc_delta": -0.0244,
+      "status": "HARM"
+    },
+    {
+      "race": "Black",
+      "gender": "Male",
+      "b0_acc": 0.8256,
+      "after_acc": 0.8089,
+      "acc_delta": -0.0167,
+      "status": "HARM"
+    },
+    {
+      "race": "Indian",
+      "gender": "Female",
+      "b0_acc": 0.8362,
+      "after_acc": 0.8206,
+      "acc_delta": -0.0156,
+      "status": "HARM"
+    },
+    {
+      "race": "Latino_Hispanic",
+      "gender": "Female",
+      "b0_acc": 0.8341,
+      "after_acc": 0.8262,
+      "acc_delta": -0.0079,
+      "status": "OK"
+    },
+    {
+      "race": "East Asian",
+      "gender": "Female",
+      "b0_acc": 0.7991,
+      "after_acc": 0.792,
+      "acc_delta": -0.0071,
+      "status": "OK"
+    },
+    {
+      "race": "White",
+      "gender": "Male",
+      "b0_acc": 0.8127,
+      "after_acc": 0.8077,
+      "acc_delta": -0.005,
+      "status": "OK"
+    },
+    {
+      "race": "Middle Eastern",
+      "gender": "Male",
+      "b0_acc": 0.8424,
+      "after_acc": 0.8389,
+      "acc_delta": -0.0035,
+      "status": "OK"
+    },
+    {
+      "race": "Indian",
+      "gender": "Male",
+      "b0_acc": 0.832,
+      "after_acc": 0.8292,
+      "acc_delta": -0.0028,
+      "status": "OK"
+    },
+    {
+      "race": "Latino_Hispanic",
+      "gender": "Male",
+      "b0_acc": 0.8289,
+      "after_acc": 0.8296,
+      "acc_delta": 0.0007,
+      "status": "OK"
+    },
+    {
+      "race": "Southeast Asian",
+      "gender": "Female",
+      "b0_acc": 0.8282,
+      "after_acc": 0.8317,
+      "acc_delta": 0.0035,
+      "status": "OK"
+    },
+    {
+      "race": "Southeast Asian",
+      "gender": "Male",
+      "b0_acc": 0.8139,
+      "after_acc": 0.8185,
+      "acc_delta": 0.0046,
+      "status": "OK"
+    },
+    {
+      "race": "Black",
+      "gender": "Female",
+      "b0_acc": 0.7988,
+      "after_acc": 0.8054,
+      "acc_delta": 0.0066,
+      "status": "OK"
+    },
+    {
+      "race": "Middle Eastern",
+      "gender": "Female",
+      "b0_acc": 0.7891,
+      "after_acc": 0.7969,
+      "acc_delta": 0.0078,
+      "status": "OK"
+    },
+    {
+      "race": "East Asian",
+      "gender": "Male",
+      "b0_acc": 0.7956,
+      "after_acc": 0.8066,
+      "acc_delta": 0.011,
+      "status": "OK"
+    }
+  ],
+  "warnings": [
+    "Worst-Group Accuracy (WGA) fell by -1.21 pp (0.7974 \u2192 0.7853), breaching the -1.20 pp safety guard.",
+    "Equalized Odds (EOdd) worsened by +0.0206 (0.1452 \u2192 0.1658), exceeding the +0.015 fairness guard.",
+    "Equal Opportunity (EOpp1) worsened by +0.0206 (exceeds +0.020).",
+    "95% bootstrap upper CI for EOdd (0.2047) exceeds Teacher-anchored cap (0.1800)."
+  ],
+  "paired_notes": [
+    "B7a vs. B1 EODD: \u0394=-0.0248 [-0.0598, +0.0026], p_1s=0.0390, p_2s=0.0780 (BORDERLINE (p_1s < 0.05))",
+    "B7a vs. B1 WGA: \u0394=+0.0051 [-0.0100, +0.0157], p_1s=0.3070, p_2s=0.6140 (NO (n.s.))",
+    "B7a vs. B1 EOPP1: \u0394=-0.0248 [-0.0590, +0.0046], p_1s=0.0460, p_2s=0.0920 (BORDERLINE (p_1s < 0.05))"
+  ],
+  "recommended_config": "B7a (FairHybrid FP32 ONNX)",
+  "recommended_reason": "Switch from conventional magnitude pruning (B1) to CVaR-Taylor + GroupDRO KD (B7a). B7a lowers test EOdd from 0.1658 \u2192 0.1410 (-0.0248, paired bootstrap one-sided p=0.039), recovers +0.51 pp WGA, cuts pruning regressions by 60 (1,420 \u2192 1,360), and keeps the 95% upper CI below the Teacher-anchored 0.180 cap."
+}

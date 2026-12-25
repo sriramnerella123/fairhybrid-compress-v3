@@ -1,0 +1,57 @@
+model,group_id,race,gender,subgroup,n,acc,tpr,fpr
+B0 (Teacher FP32),0,East Asian,Male,East Asian / Male,1365,0.7956,0.7817,0.1954
+B0 (Teacher FP32),1,East Asian,Female,East Asian / Female,1404,0.7991,0.6303,0.1329
+B0 (Teacher FP32),2,Indian,Male,Indian / Male,1417,0.832,0.8704,0.2129
+B0 (Teacher FP32),3,Indian,Female,Indian / Female,1349,0.8362,0.7857,0.1248
+B0 (Teacher FP32),4,Black,Male,Black / Male,1376,0.8256,0.876,0.2149
+B0 (Teacher FP32),5,Black,Female,Black / Female,1382,0.7988,0.7643,0.1776
+B0 (Teacher FP32),6,White,Male,White / Male,2002,0.8127,0.899,0.3107
+B0 (Teacher FP32),7,White,Female,White / Female,1720,0.7837,0.7804,0.2138
+B0 (Teacher FP32),8,Middle Eastern,Male,Middle Eastern / Male,1440,0.8424,0.8925,0.2466
+B0 (Teacher FP32),9,Middle Eastern,Female,Middle Eastern / Female,645,0.7891,0.7591,0.1887
+B0 (Teacher FP32),10,Latino_Hispanic,Male,Latino_Hispanic / Male,1479,0.8289,0.897,0.2504
+B0 (Teacher FP32),11,Latino_Hispanic,Female,Latino_Hispanic / Female,1519,0.8341,0.7831,0.1277
+B0 (Teacher FP32),12,Southeast Asian,Male,Southeast Asian / Male,1295,0.8139,0.8113,0.1841
+B0 (Teacher FP32),13,Southeast Asian,Female,Southeast Asian / Female,1147,0.8282,0.6788,0.0959
+B1 (Conventional Pruned),0,East Asian,Male,East Asian / Male,1365,0.8066,0.7481,0.1556
+B1 (Conventional Pruned),1,East Asian,Female,East Asian / Female,1404,0.792,0.6055,0.1329
+B1 (Conventional Pruned),2,Indian,Male,Indian / Male,1417,0.8292,0.856,0.2021
+B1 (Conventional Pruned),3,Indian,Female,Indian / Female,1349,0.8206,0.7483,0.1235
+B1 (Conventional Pruned),4,Black,Male,Black / Male,1376,0.8089,0.8385,0.2149
+B1 (Conventional Pruned),5,Black,Female,Black / Female,1382,0.8054,0.75,0.1569
+B1 (Conventional Pruned),6,White,Male,White / Male,2002,0.8077,0.8812,0.2973
+B1 (Conventional Pruned),7,White,Female,White / Female,1720,0.7593,0.7776,0.2543
+B1 (Conventional Pruned),8,Middle Eastern,Male,Middle Eastern / Male,1440,0.8389,0.8817,0.237
+B1 (Conventional Pruned),9,Middle Eastern,Female,Middle Eastern / Female,645,0.7969,0.7555,0.1725
+B1 (Conventional Pruned),10,Latino_Hispanic,Male,Latino_Hispanic / Male,1479,0.8296,0.8769,0.2255
+B1 (Conventional Pruned),11,Latino_Hispanic,Female,Latino_Hispanic / Female,1519,0.8262,0.7785,0.1381
+B1 (Conventional Pruned),12,Southeast Asian,Male,Southeast Asian / Male,1295,0.8185,0.8113,0.1761
+B1 (Conventional Pruned),13,Southeast Asian,Female,Southeast Asian / Female,1147,0.8317,0.6865,0.0946
+B7a (Race-Only FairHybrid),0,East Asian,Male,East Asian / Male,1365,0.8015,0.791,0.1918
+B7a (Race-Only FairHybrid),1,East Asian,Female,East Asian / Female,1404,0.787,0.6179,0.1449
+B7a (Race-Only FairHybrid),2,Indian,Male,Indian / Male,1417,0.832,0.877,0.2205
+B7a (Race-Only FairHybrid),3,Indian,Female,Indian / Female,1349,0.8199,0.7483,0.1248
+B7a (Race-Only FairHybrid),4,Black,Male,Black / Male,1376,0.8169,0.8793,0.2333
+B7a (Race-Only FairHybrid),5,Black,Female,Black / Female,1382,0.8119,0.7768,0.1642
+B7a (Race-Only FairHybrid),6,White,Male,White / Male,2002,0.8072,0.8676,0.2791
+B7a (Race-Only FairHybrid),7,White,Female,White / Female,1720,0.7709,0.7353,0.2026
+B7a (Race-Only FairHybrid),8,Middle Eastern,Male,Middle Eastern / Male,1440,0.8472,0.8947,0.237
+B7a (Race-Only FairHybrid),9,Middle Eastern,Female,Middle Eastern / Female,645,0.7938,0.7336,0.1617
+B7a (Race-Only FairHybrid),10,Latino_Hispanic,Male,Latino_Hispanic / Male,1479,0.8364,0.8894,0.2255
+B7a (Race-Only FairHybrid),11,Latino_Hispanic,Female,Latino_Hispanic / Female,1519,0.8249,0.7846,0.145
+B7a (Race-Only FairHybrid),12,Southeast Asian,Male,Southeast Asian / Male,1295,0.8046,0.8149,0.203
+B7a (Race-Only FairHybrid),13,Southeast Asian,Female,Southeast Asian / Female,1147,0.8213,0.6839,0.1091
+B7a-Intersectional (Race x Gender),0,East Asian,Male,East Asian / Male,1365,0.8073,0.7631,0.1641
+B7a-Intersectional (Race x Gender),1,East Asian,Female,East Asian / Female,1404,0.7984,0.5782,0.1129
+B7a-Intersectional (Race x Gender),2,Indian,Male,Indian / Male,1417,0.8292,0.877,0.2266
+B7a-Intersectional (Race x Gender),3,Indian,Female,Indian / Female,1349,0.8251,0.7568,0.1222
+B7a-Intersectional (Race x Gender),4,Black,Male,Black / Male,1376,0.8205,0.8842,0.2307
+B7a-Intersectional (Race x Gender),5,Black,Female,Black / Female,1382,0.8068,0.75,0.1545
+B7a-Intersectional (Race x Gender),6,White,Male,White / Male,2002,0.8002,0.8778,0.3107
+B7a-Intersectional (Race x Gender),7,White,Female,White / Female,1720,0.7692,0.7326,0.2036
+B7a-Intersectional (Race x Gender),8,Middle Eastern,Male,Middle Eastern / Male,1440,0.8389,0.8947,0.2601
+B7a-Intersectional (Race x Gender),9,Middle Eastern,Female,Middle Eastern / Female,645,0.7953,0.7226,0.1509
+B7a-Intersectional (Race x Gender),10,Latino_Hispanic,Male,Latino_Hispanic / Male,1479,0.8546,0.907,0.2064
+B7a-Intersectional (Race x Gender),11,Latino_Hispanic,Female,Latino_Hispanic / Female,1519,0.8157,0.7569,0.1404
+B7a-Intersectional (Race x Gender),12,Southeast Asian,Male,Southeast Asian / Male,1295,0.8093,0.7967,0.1815
+B7a-Intersectional (Race x Gender),13,Southeast Asian,Female,Southeast Asian / Female,1147,0.8239,0.671,0.0986

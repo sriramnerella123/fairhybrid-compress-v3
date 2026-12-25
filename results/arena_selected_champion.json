@@ -1,0 +1,18 @@
+{
+  "hardware": "Intel CPU",
+  "rank": 1,
+  "config_id": "B7a_FP32",
+  "method": "Pruning + Fair KD (B7a FP32 ONNX)",
+  "precision": "FP32 ONNX",
+  "overall_score": 79.6,
+  "test_acc": 0.8126,
+  "test_wga": 0.7904,
+  "test_eodd": 0.141,
+  "size_mb": 36.61,
+  "latency_ms": 8.87,
+  "energy_mj_per_img": 195.1,
+  "flip_rate_pct": 0.0,
+  "data_source": "Measured (Intel ONNX 4T)",
+  "artifact_path": "artifacts/B7a_e2_s42_fp32.onnx",
+  "cli_command": "python experiments/run_3seed_confirm.py --scenario e2 --prune-ratio 0.35 --variants B7a"
+}

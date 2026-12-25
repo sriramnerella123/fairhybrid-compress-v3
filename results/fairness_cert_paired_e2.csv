@@ -1,0 +1,9 @@
+comparison,metric,delta_point,delta_ci_lo,delta_ci_hi,delta_se,p_value_two_sided,p_value_one_sided,significant_alpha_005,overall_mcnemar_p
+B7a vs. B1 (Conventional),EODD,-0.0248,-0.0598,0.0026,0.0159,0.078,0.039,BORDERLINE (p_1s < 0.05),
+B7a vs. B1 (Conventional),WGA,0.0051,-0.01,0.0157,0.0067,0.614,0.307,NO (n.s.),
+B7a vs. B1 (Conventional),ACC,0.0008,-0.0044,0.0063,0.0027,0.77,0.385,NO (n.s.),0.7747
+B7a vs. B1 (Conventional),EOPP1,-0.0248,-0.059,0.0046,0.0161,0.092,0.046,BORDERLINE (p_1s < 0.05),
+B7a vs. B0 (Teacher),EODD,-0.0042,-0.0389,0.0238,0.0164,0.7,0.35,NO (n.s.),
+B7a vs. B0 (Teacher),WGA,-0.007,-0.0181,0.0063,0.0061,0.31,0.849,NO (n.s.),
+B7a vs. B0 (Teacher),ACC,-0.0036,-0.009,0.0013,0.0027,0.17,0.918,NO (n.s.),0.1738
+B7a vs. B0 (Teacher),EOPP1,-0.0042,-0.0389,0.0247,0.0166,0.738,0.369,NO (n.s.),

@@ -1,0 +1,14 @@
+vendor,device,isa_or_backend,variant,precision,batch_size,size_mb,p50_ms,p95_ms,throughput_fps,speedup_vs_b0,source
+Intel,13th Gen Intel(R) Core(TM) i7-13700HX (4T),PyTorch CPU (AVX2 (no VNNI)),B0 (Teacher FP32),FP32,1,89.68,39.42,45.79,26.6,1.0,Measured
+Intel,13th Gen Intel(R) Core(TM) i7-13700HX (4T),PyTorch CPU (AVX2 (no VNNI)),B7a (Pruned FP32),FP32,1,36.65,21.33,24.28,51.3,1.89,Measured
+Intel,13th Gen Intel(R) Core(TM) i7-13700HX (4T),ONNX Runtime (AVX2 (no VNNI)),B7a (Pruned FP32 ONNX),FP32 ONNX,1,36.61,8.25,8.87,112.7,2.07,Measured
+NVIDIA,NVIDIA GeForce RTX 5050 Laptop GPU,CUDA Tensor Cores,B0 (Teacher FP32),FP32,1,89.68,4.08,5.91,224.2,1.0,Measured
+NVIDIA,NVIDIA GeForce RTX 5050 Laptop GPU,CUDA Tensor Cores,B7a (Pruned FP32),FP32,1,36.65,4.25,5.95,216.9,0.99,Measured
+NVIDIA,NVIDIA GeForce RTX 5050 Laptop GPU,CUDA Tensor Cores,B7a (Pruned BF16 AMP),BF16 Tensor Core,1,18.32,6.31,7.64,157.1,0.77,Measured
+NVIDIA,NVIDIA GeForce RTX 5050 Laptop GPU,CUDA Tensor Cores,"B7a (Pruned BF16, Batch=32)",BF16 Tensor Core,32,18.32,21.45,24.88,1487.7,6.64,Measured
+AMD,AMD Ryzen 7 7840U / Zen 4 (4T),AVX-512 VNNI,B0 (Teacher FP32),FP32,1,89.68,15.69,16.87,62.4,1.0,Roofline-Projected
+AMD,AMD Ryzen 7 7840U / Zen 4 (4T),AVX-512 VNNI,B7a (Pruned FP32),FP32,1,36.65,7.59,8.16,129.0,2.07,Roofline-Projected
+AMD,AMD Ryzen 7 7840U / Zen 4 (4T),AVX-512 VNNI,B7a (Pruned INT8),INT8 (AVX-512 VNNI),1,9.51,4.6,4.95,212.7,3.41,Roofline-Projected
+ARM,ARM Cortex-A76 / Raspberry Pi 5 (4T),ARM NEON DotProd,B0 (Teacher FP32),FP32,1,89.68,53.44,56.85,18.3,1.0,Roofline-Projected
+ARM,ARM Cortex-A76 / Raspberry Pi 5 (4T),ARM NEON DotProd,B7a (Pruned FP32),FP32,1,36.65,25.85,27.5,37.9,2.07,Roofline-Projected
+ARM,ARM Cortex-A76 / Raspberry Pi 5 (4T),ARM NEON DotProd,B7a (Pruned INT8),INT8 (NEON DotProd),1,9.51,13.97,14.86,70.1,3.83,Roofline-Projected

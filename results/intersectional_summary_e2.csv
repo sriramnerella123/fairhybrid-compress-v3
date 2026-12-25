@@ -1,0 +1,5 @@
+model,params,test_acc,race_wga,race_eodd,intersectional_wga,intersectional_eodd
+B0 (Teacher FP32),23510081,0.8162,0.7974,0.1452,0.7956,0.2687
+B1 (Conventional Pruned),9607449,0.8118,0.7853,0.1658,0.792,0.2757
+B7a (Race-Only FairHybrid),9607449,0.8126,0.7904,0.141,0.787,0.2614
+B7a-Intersectional (Race x Gender),9607449,0.8136,0.7859,0.1715,0.7984,0.306
