@@ -1,0 +1,56 @@
+project: FairHybrid-Compress-v3
+seed_split: 42
+seeds_train: [42, 123, 2026]
+
+dataset:
+  hf_name: HuggingFaceM4/FairFace
+  hf_config: "0.25"
+  binary_age_threshold_idx: 4   # age idx >= 4 => "30-39" .. "more than 70" (>= 30)
+  splits:
+    train: 0.50
+    audit_cal: 0.10
+    quant_cal: 0.05
+    val: 0.15
+    test: 0.20
+  e2_downsample_groups: ["Southeast Asian", "Middle Eastern"]
+  e2_keep_fraction: 0.20        # 5x reduction in train ONLY
+  min_cell_support_val_test: 100
+  min_cell_support_audit_cal: 50
+
+pruning:
+  shrinkage_tau: 100.0
+  cvar_frac: 0.30
+  candidate_prune_ratios: [0.25, 0.40, 0.50]
+
+recovery_v3:
+  epochs: 8
+  batch_size: 64
+  lr: 3.0e-4
+  alpha_kd: 0.40
+  t_min: 1.0
+  t_max: 3.0
+  margin_scale: 1.5
+  boundary_gamma: 0.0           # 0.0 for B7a; 0.5 tested separately in B7b
+  ema_beta: 0.85
+  loss_shrink_tau: 100.0
+  size_adj_c: 1.0
+  dro_lr: 0.03
+  q_min: 0.02
+  q_max: 0.50
+  dual_warmup_epochs: 2
+  dual_lr_init: 0.05
+  dual_max: 15.0
+  z_safe: 1.64
+
+quantization:
+  fp32_head_excluded: true
+  candidate_fp32_extra_k: [0, 1]   # M = 3 prune ratios x 2 k values = 6 candidates
+
+gate:
+  bootstrap_resamples: 5000
+  fwer_alpha: 0.05
+  # Paired deltas locked AFTER B0 val measurement into gate_thresholds_locked.yaml
+  delta_eodd_max: 0.02
+  delta_eopp1_max: 0.02
+  delta_wga_min: -0.03
+  delta_acc_min: -0.025

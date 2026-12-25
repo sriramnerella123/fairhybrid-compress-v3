@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.agents/
+artifacts/
+*.pt
+*.pth
+*.onnx
+*.zip
+.env
+.DS_Store
